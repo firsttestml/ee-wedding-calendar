@@ -1,0 +1,20 @@
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ericka and Ephraim//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee-wedding-20270110@erickaandephraim
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Asia/Manila:20270110T160000
+DTEND;TZID=Asia/Manila:20270110T235900
+SUMMARY:Ericka & Ephraim Wedding
+DESCRIPTION:Join us as we celebrate the wedding of Ericka & Ephraim. We can't wait to celebrate with you!
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is the wedding of Ericka & Ephraim!
+END:VALARM
+END:VEVENT
+END:VCALENDAR
